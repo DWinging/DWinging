@@ -84,7 +84,7 @@
 
 ### 캠퍼스 가이드 앱: HanshinInfo
 
-`2024.07 ~ 2024.11 개발` | `2025.07 ~ 2025.09 리팩토링` | 팀장, 4인 팀 / 개인 리팩토링 | 🏆 2024 한신 AISW 페스티벌 일반부 장려상
+`2024.07 ~ 2024.11 개발` | `2025.07 ~ 2025.09 리팩토링` | 팀장, Android 개발, UI/UX 설계 | 4인 팀 / 개인 리팩토링 | 🏆 2024 한신 AISW 페스티벌 일반부 장려상
 
 - 대학 생활에 도움이 되는 정보를 담은 캠퍼스 가이드 앱
 - 앱 전체 UI/UX 설계/구현 및 코드 통합
@@ -92,7 +92,7 @@
 - 캠퍼스 지도, 전화번호, 주변 상권, 마스코트 정보의 SQLite DB 구축 및 삽입, 삭제, 조회 구현
 - 리팩토링: Kotlin / Jetpack Compose 전환, MVVM 구조 적용, 학사 일정/전화번호 크롤링 기반 자동 갱신
 - 리팩토링: 건물 사진 갱신, 학사 일정 UI 목록형으로 개선, 갱신이 어려운 상권 정보 제거
-- `Java` `SQLite` → `Kotlin` `Jetpack Compose` `RoomDB` `Firebase`
+- `Android` `Java` `SQLite` → `Kotlin` `Jetpack Compose` `RoomDB` `Firebase`
 - [GitHub (팀 프로젝트)](https://github.com/HanshinInfo/SummerProject2024) / [GitHub (개인 리팩토링)](https://github.com/DWinging/HanshinInfo_Refactoring)
 
 ### BLE 기반의 Beacon과 AR을 활용한 역사 내 내비게이션 앱: 다님길
@@ -231,10 +231,10 @@
 
 ## 🏆 Awards
 
-- **SSAFY 2학기 공통 프로젝트 우수상** <br>
+- **SSAFY 2학기 공통 프로젝트 우수상 (5반 3등)** <br>
     삼성전자주식회사, 2026.08
 
-- **SSAFY 1학기 프로젝트 최우수상** <br>
+- **SSAFY 1학기 프로젝트 최우수상 (7반 1등)** <br>
     삼성전자주식회사, 2026.06
 
 - **SSAFY 1학기 성적우수상 (7반 2등)** <br>
